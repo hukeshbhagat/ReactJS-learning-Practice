@@ -72,19 +72,52 @@
 
 // Profile Card 
 
-import ProfileCard from "./ProfileCard";
+// import ProfileCard from "./ProfileCard";
+
+// function App() {
+//   return(
+//     <>
+//     <ProfileCard name= "Hukesh" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
+
+//     <ProfileCard name= "Dev" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
+
+
+//     <ProfileCard name= "Nehal" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
+//     </>
+//   )
+// }
+
+// export default App
+
+// import User from "./User"
+
+// function App() {
+//   return(
+//     <>
+//     <User name="Lucky" age = {24}/>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+import Student from "./Student";
 
 function App() {
   return(
     <>
-    <ProfileCard name= "Hukesh" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
+    <Student name="Lucky" age={24} course="BSC-IT" college="Raisoni"/>
 
-    <ProfileCard name= "Dev" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
+    <Student name="Dev" age={23} course="BSC-IT" college="Raisoni"/>
 
-
-    <ProfileCard name= "Nehal" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
+    <Student name="Nehal" age={22} course="BSC-IT" college="Raisoni"/>
     </>
   )
 }
 
 export default App
+
+
+
+
