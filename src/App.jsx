@@ -102,16 +102,68 @@
 // export default App
 
 
-import Student from "./Student";
+// import Student from "./Student";
+
+// function App() {
+//   return(
+//     <>
+//     <Student name="Lucky" age={24} course="BSC-IT" college="Raisoni"/>
+
+//     <Student name="Dev" age={23} course="BSC-IT" college="Raisoni"/>
+
+//     <Student name="Nehal" age={22} course="BSC-IT" college="Raisoni"/>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+// import Product from "./Product";
+
+// function App() {
+//   return(
+//     <>
+//     <Product productName="Laptop" price={50000} brand="HP"/>
+//     <Product productName="Mobile" price={20000} brand="iBall"/>
+//     <Product productName="bag" price={3000} brand="Skybag"/>
+//     </>
+//   ) 
+// }
+
+// export default App
+
+
+
+// import ProfileCard from "./ProfileCard";
+
+// function App() {
+//   return(
+//     <>
+//     <ProfileCard name="Hukesh Bahgat" role="Developer" experience="Fresher" location="Nagpur"/>
+
+//     <ProfileCard name="Dev Paliya " role="Developer" experience="Fresher" location="Nagpur"/>
+
+//     <ProfileCard name="Nehal Bansod" role="Developer" experience="Fresher" location="Nagpur"/>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+import Employeecard from "./Employeecard";
 
 function App() {
   return(
     <>
-    <Student name="Lucky" age={24} course="BSC-IT" college="Raisoni"/>
+    <Employeecard name="Hukesh Bhagat" position="Developer" salary={25000} department="IT"/>
 
-    <Student name="Dev" age={23} course="BSC-IT" college="Raisoni"/>
+    <Employeecard name="Dev Paliya" position="Developer" salary={25000} department="IT"/>
 
-    <Student name="Nehal" age={22} course="BSC-IT" college="Raisoni"/>
+
+    <Employeecard name="Nehal Bansod" position="Developer" salary={25000} department="IT"/>
     </>
   )
 }
