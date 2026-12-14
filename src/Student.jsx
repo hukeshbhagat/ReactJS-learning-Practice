@@ -9,15 +9,15 @@
 
 // 1/12 Destructuring 
 
-function Student({name,age,course,college}) {
-    return(
-        <>
-        <h2>My name is {name}.</h2>
-        <h2>My age is {age}.</h2>
-        <h3>My course is {course}.</h3>
-        <h3>My college is {college}.</h3>
-        </>
-    )
-}
+// function Student({name,age,course,college}) {
+//     return(
+//         <>
+//         <h2>My name is {name}.</h2>
+//         <h2>My age is {age}.</h2>
+//         <h3>My course is {course}.</h3>
+//         <h3>My college is {college}.</h3>
+//         </>
+//     )
+// }
 
-export default Student
+// export default Student

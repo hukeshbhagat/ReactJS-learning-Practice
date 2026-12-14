@@ -14,16 +14,16 @@
 
 
 
-function ProfileCard({name,role,experience,location}) {
-    return(
-        <>
-        <h2>{name}</h2>
-        <h3>{role}</h3>
-        <h3>{experience}</h3>
-        <h3>{location}</h3>
-        </>
-    ) 
+// function ProfileCard({name,role,experience,location}) {
+//     return(
+//         <>
+//         <h2>{name}</h2>
+//         <h3>{role}</h3>
+//         <h3>{experience}</h3>
+//         <h3>{location}</h3>
+//         </>
+//     ) 
 
-}
+// }
 
-export default ProfileCard
+// export default ProfileCard

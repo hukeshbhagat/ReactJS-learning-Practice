@@ -12,13 +12,13 @@
 
 // 1/12 
 
-function User({name,age}) {
-    return(
-        <>
-        <h2>Hello, my name is {name}</h2>
-        <h2>My age is {age}</h2>
-        </>
-    )
-}
+// function User({name,age}) {
+//     return(
+//         <>
+//         <h2>Hello, my name is {name}</h2>
+//         <h2>My age is {age}</h2>
+//         </>
+//     )
+// }
 
-export default User
+// export default User

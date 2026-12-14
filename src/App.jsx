@@ -153,22 +153,132 @@
 
 
 
-import Employeecard from "./Employeecard";
+// import Employeecard from "./Employeecard";
+
+// function App() {
+//   return(
+//     <>
+//     <Employeecard name="Hukesh Bhagat" position="Developer" salary={25000} department="IT"/>
+
+//     <Employeecard name="Dev Paliya" position="Developer" salary={25000} department="IT"/>
+
+
+//     <Employeecard name="Nehal Bansod" position="Developer" salary={25000} department="IT"/>
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+// useState hook heading
+
+
+
+
+// import {useState} from "react";
+
+// function App() {
+//   const [count, setCount] = useState(0);
+
+//   return (
+//     <>
+//     <h1>{count}</h1>
+//     <button onClick={() => setCount(count + 1)}>Increase</button>
+//     </>
+//   )
+// }
+
+// export default App;
+
+
+// 03/12 useState Hooks  
+
+
+// import {useState} from "react";
+
+// function App() {
+//   const [count,setCount] = useState(10);
+
+//   return(
+//     <>
+//     <h1>{count}</h1>
+//     <button onClick={() => setCount(count + 1)}>Increase</button>
+//     <button onClick={() => setCount(count - 1)}>Decrease</button>
+//     <button  onClick={() => setCount(10)}>Reset</button>
+
+    
+//     </>
+//   )
+  
+
+// }
+
+// export default App;
+
+
+
+// Toggle component 
+
+// import Toggle from "./Toggle";
+
+// function App() {
+//   return (
+//     <>
+//     <Toggle/>
+//     </>
+//   )
+// }
+
+// export default Toggle
+
+
+// 14/12 
+
+// import { useState } from "react";
+
+// function App() {
+//     const [count,setCount] = useState(0);
+
+//     return (
+//         <>
+//         <h1>{count}</h1>
+//         <button onClick={() => setCount(count + 1)}>Increase</button>
+//         </>
+//     )
+// }
+
+// export default App;
+
+
+import { useState } from "react";
 
 function App() {
-  return(
-    <>
-    <Employeecard name="Hukesh Bhagat" position="Developer" salary={25000} department="IT"/>
+    const [count,setCount] = useState(10);
 
-    <Employeecard name="Dev Paliya" position="Developer" salary={25000} department="IT"/>
-
-
-    <Employeecard name="Nehal Bansod" position="Developer" salary={25000} department="IT"/>
-    </>
-  )
+    return(
+        <>
+        <h1>{count}</h1>
+        <button onClick={() => setCount(count + 1)}>Increase</button>
+        <button onClick={() => setCount(count - 1)}>Decrease</button>
+        <button onClick={() => setCount(10)}>Reset</button>
+        </>
+    )
 }
 
 export default App
+
+
+
+
+
+
+
+
+
+
+
 
 
 
