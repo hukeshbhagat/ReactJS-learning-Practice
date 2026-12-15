@@ -231,7 +231,7 @@
 //   )
 // }
 
-// export default Toggle
+// export default App
 
 
 // 14/12 
@@ -252,22 +252,75 @@
 // export default App;
 
 
+// import { useState } from "react";
+
+// function App() {
+//     const [count,setCount] = useState(10);
+
+//     return(
+//         <>
+//         <h1>{count}</h1>
+//         <button onClick={() => setCount(count + 1)}>Increase</button>
+//         <button onClick={() => setCount(count - 1)}>Decrease</button>
+//         <button onClick={() => setCount(10)}>Reset</button>
+//         </>
+//     )
+// }
+
+// export default App
+
+
+
+
+// import Toggle from "./Toggle";
+
+// function App() {
+//     return (
+//         <>
+//             <h1>React Day 5</h1>
+//             <Toggle />
+//         </>
+//     );
+// }
+
+// export default App;
+
+
+
 import { useState } from "react";
 
 function App() {
-    const [count,setCount] = useState(10);
+    const [likes,setLikes] = useState(0)
 
-    return(
+    return (
         <>
-        <h1>{count}</h1>
-        <button onClick={() => setCount(count + 1)}>Increase</button>
-        <button onClick={() => setCount(count - 1)}>Decrease</button>
-        <button onClick={() => setCount(10)}>Reset</button>
+        <h2>{likes} Likes</h2>
+        <button onClick={() => setLikes(likes + 1)}>Increase</button>
+
+        <button onClick={() => {
+            if(likes > 0) {
+                setLikes(likes -1)
+
+            }
+        }}>Unlike</button>
+
+          
         </>
     )
 }
 
 export default App
+
+{/* <button onClick={() => {
+    if (likes > 0) {
+        setLikes(likes - 1)
+    }
+}}>
+    Unlike
+</button> */}
+
+
+
 
 
 
