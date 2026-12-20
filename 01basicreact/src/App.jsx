@@ -395,21 +395,21 @@
 
 
 // 1.
-import { useState } from "react";
+// import { useState } from "react";
 
-function App() {
-    const [name,setName] = useState("Lucky")
+// function App() {
+//     const [name,setName] = useState("Lucky")
 
-    return(
-    <>
-    <h2>Hello {name}</h2>
-    <button onClick={() => setName("Developer")}>click</button>
-    </>
-    )
+//     return(
+//     <>
+//     <h2>Hello {name}</h2>
+//     <button onClick={() => setName("Developer")}>click</button>
+//     </>
+//     )
     
-}
+// }
 
-export default App
+// export default App
 
 
 // 2.
@@ -449,6 +449,74 @@ export default App
 
 // export default App
 
+
+// 20/12 
+// counter App 
+
+// import { useState } from "react";
+
+// function App() {
+//         const [count,setCount] = useState(0)
+
+//         return(
+//                 <>
+//                 <h2>Number of count is = {count}</h2>
+//                 <button onClick={() => setCount(count + 1)}>Increase</button>
+//                 <button onClick={() => setCount(count - 1)}>Decrease</button>
+//                 <button onClick={() => setCount(0)}>Reset</button>
+//                 </>
+//         )
+// }
+
+// export default App
+
+
+// import { useState } from "react";
+
+// function App() {
+//         const [input,setInput] = useState("")
+//         const [show,setShow] = useState(false)
+
+//         return(
+//                 <>
+//                 <input onChange={(e) => setInput(e.target.value)} type="text" />
+//                 <button onClick={() => setShow(!show)}>Click Me</button>
+
+//                 {show && input.trim() !== "" && <h2>Hello {input}</h2>}
+
+                
+//                 </>
+//         )
+// }
+
+// export default App
+
+
+
+// 4.
+
+import { useState } from "react";
+
+function App() {
+        const [mes,setMes] = useState("Welcome to React.")
+        const [back,setBack] = useState(false)
+
+
+        return(
+                <>
+                <div style={{backgroundColor: back ? "red" : "white"}}>
+                        <h2>{mes}</h2>
+                <button 
+                onClick={() => {
+                        setMes(back ? "Welcome to React." : "You clicked the button!")
+                        setBack(!back)
+                        }}  >BG Change Btn</button>
+                </div>
+                </>
+        )
+}
+
+export default App
 
 
 
