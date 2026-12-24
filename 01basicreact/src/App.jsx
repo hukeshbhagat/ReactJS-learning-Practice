@@ -495,29 +495,104 @@
 
 // 4.
 
+// import { useState } from "react";
+
+// function App() {
+//         const [mes,setMes] = useState("Welcome to React.")
+//         const [back,setBack] = useState(false)
+
+
+//         return(
+//                 <>
+//                 <div style={{backgroundColor: back ? "red" : "white"}}>
+//                         <h2>{mes}</h2>
+//                 <button 
+//                 onClick={() => {
+//                         setMes(back ? "Welcome to React." : "You clicked the button!")
+//                         setBack(!back)
+//                         }}  >BG Change Btn</button>
+//                 </div>
+//                 </>
+//         )
+// }
+
+// export default App
+
+// 5.
+
+
+// import { useState } from "react";
+
+// function App() {
+//         const [count,setCount] = useState(0)
+
+
+//         return(
+//                 <>
+//                 <h2>count = {count}</h2>
+
+//                 <button onClick={() => setCount(count + 1)}>Increase Btn</button>
+
+//                 <button onClick={() => {if(count > 0) {
+//                         setCount(count -1)
+//                 } }}>Decrease Btn</button>
+
+//                 <button onClick={() => setCount(0)}>Reset Btn</button>
+//                 </>
+//         )
+
+// }
+
+// export default App
+
+
+// import { useState } from "react";
+
+// function App() {
+//         const [input,setInput] = useState("")
+//         const [show,setShow] = useState(false)
+
+
+//         return(
+//                 <>
+//                 <input type="text" onChange={(e) => setInput(e.target.value)}/>
+//                 <button onClick={() => setShow(true)}>Show Greeting</button>
+
+//                 {show && <h2>Hello {input}! Welcome to React.</h2> }
+//                 </>
+//         )
+// }
+
+// export default App
+
+
+// 3.
+
 import { useState } from "react";
 
 function App() {
-        const [mes,setMes] = useState("Welcome to React.")
-        const [back,setBack] = useState(false)
+        const [input,setInput] = useState("");
+        const [show,setShow] = useState(false);
+        
 
 
         return(
                 <>
-                <div style={{backgroundColor: back ? "red" : "white"}}>
-                        <h2>{mes}</h2>
-                <button 
-                onClick={() => {
-                        setMes(back ? "Welcome to React." : "You clicked the button!")
-                        setBack(!back)
-                        }}  >BG Change Btn</button>
-                </div>
+                <input type="text" value={input} onChange={(e) => setInput(e.target.value)}/>
+
+                <button onClick={() => setShow(!show)}>Show/Hide</button>
+                <button onClick={() => {setInput("") 
+                        setShow(false)
+                } }>Reset</button>
+
+
+                {show && <h2>Hello {input}! Welcome to React.</h2> }
                 </>
         )
+
 }
 
 export default App
-
 
 
 
