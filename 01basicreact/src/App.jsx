@@ -49,9 +49,7 @@
 
 // export default App;
 
-
-// Product Component 
-
+// Product Component
 
 // import Product from "./Product";
 
@@ -69,8 +67,7 @@
 
 // export default App
 
-
-// Profile Card 
+// Profile Card
 
 // import ProfileCard from "./ProfileCard";
 
@@ -80,7 +77,6 @@
 //     <ProfileCard name= "Hukesh" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
 
 //     <ProfileCard name= "Dev" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
-
 
 //     <ProfileCard name= "Nehal" role= {"Full Stack Developer"} experience= "Fresher" location= "Nagpur"/>
 //     </>
@@ -101,7 +97,6 @@
 
 // export default App
 
-
 // import Student from "./Student";
 
 // function App() {
@@ -118,7 +113,6 @@
 
 // export default App
 
-
 // import Product from "./Product";
 
 // function App() {
@@ -128,12 +122,10 @@
 //     <Product productName="Mobile" price={20000} brand="iBall"/>
 //     <Product productName="bag" price={3000} brand="Skybag"/>
 //     </>
-//   ) 
+//   )
 // }
 
 // export default App
-
-
 
 // import ProfileCard from "./ProfileCard";
 
@@ -151,8 +143,6 @@
 
 // export default App
 
-
-
 // import Employeecard from "./Employeecard";
 
 // function App() {
@@ -162,7 +152,6 @@
 
 //     <Employeecard name="Dev Paliya" position="Developer" salary={25000} department="IT"/>
 
-
 //     <Employeecard name="Nehal Bansod" position="Developer" salary={25000} department="IT"/>
 //     </>
 //   )
@@ -170,12 +159,7 @@
 
 // export default App
 
-
-
 // useState hook heading
-
-
-
 
 // import {useState} from "react";
 
@@ -192,9 +176,7 @@
 
 // export default App;
 
-
-// 03/12 useState Hooks  
-
+// 03/12 useState Hooks
 
 // import {useState} from "react";
 
@@ -208,18 +190,14 @@
 //     <button onClick={() => setCount(count - 1)}>Decrease</button>
 //     <button  onClick={() => setCount(10)}>Reset</button>
 
-    
 //     </>
 //   )
-  
 
 // }
 
 // export default App;
 
-
-
-// Toggle component 
+// Toggle component
 
 // import Toggle from "./Toggle";
 
@@ -233,8 +211,7 @@
 
 // export default App
 
-
-// 14/12 
+// 14/12
 
 // import { useState } from "react";
 
@@ -250,7 +227,6 @@
 // }
 
 // export default App;
-
 
 // import { useState } from "react";
 
@@ -269,9 +245,6 @@
 
 // export default App
 
-
-
-
 // import Toggle from "./Toggle";
 
 // function App() {
@@ -284,8 +257,6 @@
 // }
 
 // export default App;
-
-
 
 // import { useState } from "react";
 
@@ -304,13 +275,11 @@
 //             }
 //         }}>Unlike</button>
 
-          
 //         </>
 //     )
 // }
 
 // export default App
-
 
 // 16/12 useState again practice
 
@@ -336,7 +305,6 @@
 
 // export default App
 
-
 // 2.
 
 // import { useState } from "react";
@@ -358,9 +326,7 @@
 
 // export default App
 
-
 // import { useState } from "react";
-
 
 // function App() {
 //     const [like,setLikes] = useState(0)
@@ -375,15 +341,13 @@
 //                 setLikes(like - 1)
 //             }
 //         }}>Unlike</button>
-       
+
 //         </>
-        
-//     ) 
+
+//     )
 // }
 
 // export default App
-
-
 
 // 18/12 Day 6 useState + Events
 
@@ -392,7 +356,6 @@
         const [name, setName] = useState("Lucky");
 
         const [show,setShow] = userState(true) */
-
 
 // 1.
 // import { useState } from "react";
@@ -406,11 +369,10 @@
 //     <button onClick={() => setName("Developer")}>click</button>
 //     </>
 //     )
-    
+
 // }
 
 // export default App
-
 
 // 2.
 // import { useState } from "react";
@@ -428,7 +390,6 @@
 
 // export default App
 
-
 // 3.
 // import { useState } from "react";
 
@@ -438,7 +399,7 @@
 
 //     return(
 //         <>
-        
+
 //         <input type="text" onChange={(e) => setInput(e.target.value)} />
 //         <button onClick={() => setShow(!show)}>Click</button>
 
@@ -449,9 +410,8 @@
 
 // export default App
 
-
-// 20/12 
-// counter App 
+// 20/12
+// counter App
 
 // import { useState } from "react";
 
@@ -470,7 +430,6 @@
 
 // export default App
 
-
 // import { useState } from "react";
 
 // function App() {
@@ -484,14 +443,11 @@
 
 //                 {show && input.trim() !== "" && <h2>Hello {input}</h2>}
 
-                
 //                 </>
 //         )
 // }
 
 // export default App
-
-
 
 // 4.
 
@@ -501,12 +457,11 @@
 //         const [mes,setMes] = useState("Welcome to React.")
 //         const [back,setBack] = useState(false)
 
-
 //         return(
 //                 <>
 //                 <div style={{backgroundColor: back ? "red" : "white"}}>
 //                         <h2>{mes}</h2>
-//                 <button 
+//                 <button
 //                 onClick={() => {
 //                         setMes(back ? "Welcome to React." : "You clicked the button!")
 //                         setBack(!back)
@@ -520,12 +475,10 @@
 
 // 5.
 
-
 // import { useState } from "react";
 
 // function App() {
 //         const [count,setCount] = useState(0)
-
 
 //         return(
 //                 <>
@@ -545,13 +498,11 @@
 
 // export default App
 
-
 // import { useState } from "react";
 
 // function App() {
 //         const [input,setInput] = useState("")
 //         const [show,setShow] = useState(false)
-
 
 //         return(
 //                 <>
@@ -565,48 +516,103 @@
 
 // export default App
 
+// 3.
+
+// import { useState } from "react";
+
+// function App() {
+//         const [input,setInput] = useState("");
+//         const [show,setShow] = useState(false);
+
+//         return(
+//                 <>
+//                 <input type="text" value={input} onChange={(e) => setInput(e.target.value)}/>
+
+//                 <button onClick={() => setShow(!show)}>Show/Hide</button>
+//                 <button onClick={() => {setInput("")
+//                         setShow(false)
+//                 } }>Reset</button>
+
+//                 {show && <h2>Hello {input}! Welcome to React.</h2> }
+//                 </>
+//         )
+
+// }
+
+// export default App
+
+// 25/12 Conditional Rendering
+
+// function App() {
+//         const isLoggedIn = true;
+
+//         return (
+//                 <>
+//                 {isLoggedIn ? (
+//                         <h2>Welcome User!</h2>) : (<h2>Please Login</h2>)}
+//                 </>
+//         )
+// }
+// export default App
+
+// 1.
+
+// import { useState } from "react"
+
+// function App() {
+//         const [isLoggedIn,setIsLoggedIn] = useState(true)
+
+//         return (
+//                 <>
+//                 {isLoggedIn ? (<h2>Welcome</h2>) : (<h2>Login</h2>)}
+//                 <button onClick={() => setIsLoggedIn(!isLoggedIn)}>Toggle</button>
+//                 </>
+//         )
+// }
+
+// export default App
+
+// 2.
+
+// import { useState } from "react";
+
+// function App() {
+//         const [show,setShow] = useState(true)
+
+//         return(
+//                 <>
+//                 <button onClick={() => setShow(!show)}>Show/Hide</button>
+
+//                 {show && <h2>Hello React</h2> }
+//                 </>
+//         )
+
+// }
+
+// export default App
 
 // 3.
 
 import { useState } from "react";
 
 function App() {
-        const [input,setInput] = useState("");
-        const [show,setShow] = useState(false);
-        
+  const [age, setAge] = useState(0);
+  const [checked,setChecked] = useState(false)
 
+  return (
+    <>
+      <input type="text" onChange={(e) => {setAge(Number(e.target.value));
+        setChecked(false)
+      }
 
-        return(
-                <>
-                <input type="text" value={input} onChange={(e) => setInput(e.target.value)}/>
+      }
+       />
 
-                <button onClick={() => setShow(!show)}>Show/Hide</button>
-                <button onClick={() => {setInput("") 
-                        setShow(false)
-                } }>Reset</button>
+      <button onClick={() => setChecked(true)}>Check Age</button>
 
-
-                {show && <h2>Hello {input}! Welcome to React.</h2> }
-                </>
-        )
-
+      {checked && (age >= 18 ? "Adult" : "Minor")}
+    </>
+  );
 }
 
-export default App
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+export default App;
