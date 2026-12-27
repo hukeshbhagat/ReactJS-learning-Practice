@@ -593,26 +593,56 @@
 
 // 3.
 
-import { useState } from "react";
+// import { useState } from "react";
 
-function App() {
-  const [age, setAge] = useState(0);
-  const [checked,setChecked] = useState(false)
+// function App() {
+//   const [age, setAge] = useState(0);
+//   const [checked,setChecked] = useState(false)
 
-  return (
-    <>
-      <input type="text" onChange={(e) => {setAge(Number(e.target.value));
-        setChecked(false)
-      }
+//   return (
+//     <>
+//       <input type="text" onChange={(e) => {setAge(Number(e.target.value));
+//         setChecked(false)
+//       }
 
-      }
-       />
+//       }
+//        />
 
-      <button onClick={() => setChecked(true)}>Check Age</button>
+//       <button onClick={() => setChecked(true)}>Check Age</button>
 
-      {checked && (age >= 18 ? "Adult" : "Minor")}
-    </>
-  );
-}
+//       {checked && (age >= 18 ? "Adult" : "Minor")}
+//     </>
+//   );
+// }
 
-export default App;
+// export default App;
+
+
+// 4.
+// import { useState } from "react";
+
+// function App() {
+
+//   const [darkMode,setDarkMode] = useState(false)
+
+//   return(
+//     <>
+//     <div style={{
+//       backgroundColor : darkMode ? "black" : "white",
+//       color : darkMode ? "white" : "black",
+//       padding: "30px"
+//     }} >
+
+//       <h2>{darkMode ? "Dark Mode" : "Light Mode"}</h2>
+
+//     </div>
+
+//     <button onClick={() => setDarkMode(!darkMode)}>Change Mode</button>
+//     </>
+//   )
+
+// }
+
+//  export default App
+
+
