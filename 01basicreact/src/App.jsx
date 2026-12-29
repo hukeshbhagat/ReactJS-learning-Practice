@@ -541,6 +541,87 @@
 
 // export default App
 
+// 28/12 Repeat 5 and 6 and 3bonus
+
+// 5.
+
+// import { useState } from "react";
+
+// function App() {
+//   const [count, setCount] = useState(0);
+
+//   return (
+//     <>
+//       <h2>count = {count}</h2>
+
+//       <button onClick={() => setCount(count + 1)}>Increase</button>
+
+//       <button onClick={() => {
+//         if(count > 0) {
+//                 setCount(count -1)
+//         }
+//       } }>Decrease</button>
+
+//       <button onClick={() => setCount(0)}>Reset</button>
+//     </>
+//   );
+// }
+
+// export default App;
+
+// 6.
+
+// import { useState } from "react";
+
+// function App() {
+//         const [input,setInput] = useState("");
+//         const [show,setShow] = useState(false)
+//   return <>
+
+//   <input type="text" onChange={(e) => setInput(e.target.value)}/>
+//   <button onClick={ () => setShow(true)}>Greet Btn</button>
+
+//   {show && input.trim() !== "" && <h2>Hello {input}</h2> }
+
+//   </>;
+// }
+
+// export default App;
+
+// 3.
+
+// import { useState } from "react";
+
+// function App() {
+//   const [name, setName] = useState("");
+//   const [show, setshow] = useState(false);
+
+//   return (
+//     <>
+//       <input
+//         type="text"
+//         value={name}
+//         onChange={(e) => setName(e.target.value)}
+//       />
+
+//       <button onClick={() => setshow(!show)}>Show/Hide Btn</button>
+
+//       <button
+//         onClick={() => {
+//           setName("");
+//           setshow(false);
+//         }}
+//       >
+//         Reset Btn
+//       </button>
+
+//       {show && name.trim() !== "" && <h2>Hello {name}. </h2>}
+//     </>
+//   );
+// }
+
+// export default App;
+
 // 25/12 Conditional Rendering
 
 // function App() {
@@ -617,7 +698,6 @@
 
 // export default App;
 
-
 // 4.
 // import { useState } from "react";
 
@@ -645,4 +725,148 @@
 
 //  export default App
 
+// import { useState } from "react";
 
+// function App() {
+//         const[loading,setLoading] = useState(true)
+
+//         return(
+//                 <>
+//                 <button onClick={() => setLoading(false)}>Click Me!</button>
+
+//                 {loading ? <h2>Loading...</h2> : <h2>Welcome Lucky</h2> }
+
+//                 </>
+//         )
+// }
+// export default App
+
+// import { useState } from "react";
+
+// function App() {
+
+//         const [count,setCount] = useState(0)
+//         const [name,setName] = useState("")
+//         const [show,setShow] = useState(false)
+
+//         return(
+//                 <>
+//                 <h2>count = {count}</h2>
+
+//                 <button onClick={() => setCount(count + 1)}>Increase Btn</button>
+
+//                 <button onClick={() => {
+//                         if(count > 0) {
+//                                 setCount(count - 1)
+//                         }
+//                 } }>Decrease Btn</button>
+
+//                 <button onClick={() => setCount(0)}>Reset Btn</button>
+
+//                 <br />
+//                 <br />
+
+//                 <input type="text" value={name} onChange={(e) => setName(e.target.value)} />
+
+//                 <button onClick={() => setShow(true)}>Show Greeting</button>
+
+//                 {show && name.trim() !== "" && <h2>Hello {name}</h2>}
+
+//                 </>
+//         )
+// }
+
+// export default App
+
+// 4.
+
+// import { useState }  from "react";
+
+// function App() {
+//         const [show,setShow] = useState(false)
+//         return(
+//                 <>
+//                 {show && <h2>Welcome Lucky</h2>}
+//                 <button onClick={() => setShow(!show)}>{show ? "Logout" : "Login"}</button>
+//                 </>
+//         )
+
+// }
+
+// export default App
+
+// 29/12 Lists & Rendering using map
+
+// function App() {
+//         const students = ["Lucky","Rahul","Amit"];
+
+//         return(
+//                 <>
+//                 <h1>Student List</h1>
+
+//                 {students.map((students,index) => (
+//                         <h2 key={index}>{students}</h2>
+//                 ))}
+//                 </>
+//         )
+// }
+
+// export default App
+
+// 1.
+
+// function App() {
+//         const names = ["Hukesh","Dev","Nehal"];
+
+//         return(
+//                 <>
+//                 <h1>Names List</h1>
+//                 {names.map((name,index) => (
+//                         <p key={index}>{name}</p>
+//                 ))}
+//                 </>
+//         )
+// }
+// export default App
+
+// 2.
+
+// function App() {
+//         const nums = [2,3,4,5]
+
+//         return(
+//                 <>
+//                 <h2>Numbers list</h2>
+//                 {nums.map((numer,index) => (
+//                         <h2 key={index}>{numer} - {numer * 2}</h2>
+//                 ))}
+//                 </>
+//         )
+
+// }
+
+// export default App
+
+// 3.
+
+function App() {
+  let students = [
+        { id: 1, name: "Hukesh", age: 24, course: "BSC-IT" },
+        {id: 2, name: "Dev", age: 23, course: "MCA"}
+];
+
+  return (
+    <>
+      {students.map((student) => (
+        <div key={student.id}>
+                <h2>{student.name}</h2>
+                <p>{student.age}</p>
+                <p>{student.course}</p>
+
+        </div>
+      ))}
+    </>
+  );
+}
+
+export default App;
