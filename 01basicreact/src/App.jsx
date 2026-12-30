@@ -849,21 +849,66 @@
 
 // 3.
 
-function App() {
-  let students = [
-        { id: 1, name: "Hukesh", age: 24, course: "BSC-IT" },
-        {id: 2, name: "Dev", age: 23, course: "MCA"}
-];
+// function App() {
+//   let students = [
+//         { id: 1, name: "Hukesh", age: 24, course: "BSC-IT" },
+//         {id: 2, name: "Dev", age: 23, course: "MCA"}
+// ];
 
+//   return (
+//     <>
+//       {students.map((student) => (
+//         <div key={student.id}>
+//                 <h2>{student.name}</h2>
+//                 <p>{student.age}</p>
+//                 <p>{student.course}</p>
+
+//         </div>
+//       ))}
+//     </>
+//   );
+// }
+
+// export default App;
+
+// 5.
+
+// function App() {
+//   const Products = [
+//     { id: 1, productName: "Mobile", price: 10000 },
+//     { id: 2, productName: "TV", price: 20000 },
+//     { id: 3, productName: "Bottel", price: 50 },
+//   ];
+
+//   return (
+//     <>
+//       <h2>Product List</h2>
+//       {Products.map((product) => (
+//         <div key={product.id}>
+//           <h2>{product.productName}</h2>
+//           <h2>{product.price}</h2>
+//         </div>
+//       ))}
+//     </>
+//   );
+// }
+
+// export default App;
+
+// 6.
+
+import StudentCard from "./StudentCard";
+
+function App() {
+  const students = [
+    { id: 1, name: "Hukesh" },
+    { id: 2, name: "Dev" },
+    { id: 3, name: "Nehal" },
+  ];
   return (
     <>
       {students.map((student) => (
-        <div key={student.id}>
-                <h2>{student.name}</h2>
-                <p>{student.age}</p>
-                <p>{student.course}</p>
-
-        </div>
+        <StudentCard key={student.id} name={student.name} />
       ))}
     </>
   );
