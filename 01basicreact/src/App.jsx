@@ -897,21 +897,49 @@
 
 // 6.
 
-import StudentCard from "./StudentCard";
+// import StudentCard from "./StudentCard";
+
+// function App() {
+//   const students = [
+//     { id: 1, name: "Hukesh" },
+//     { id: 2, name: "Dev" },
+//     { id: 3, name: "Nehal" },
+//   ];
+//   return (
+//     <>
+//       {students.map((student) => (
+//         <StudentCard key={student.id} name={student.name} />
+//       ))}
+//     </>
+//   );
+// }
+
+// export default App;
+
+
+// Bonus Challenge 31/12
+
+import ProductCard from "./Components/ProductCard";
 
 function App() {
-  const students = [
-    { id: 1, name: "Hukesh" },
-    { id: 2, name: "Dev" },
-    { id: 3, name: "Nehal" },
-  ];
-  return (
+
+  const products = [
+    {No: 1, name: "Book", price: 200},
+    {No: 2, name: "Pen", price: 20},
+    {No: 3, name: "Pencil", price: 10},
+    {No: 4, name: "Shopner", price: 5}
+  ]
+  return(
     <>
-      {students.map((student) => (
-        <StudentCard key={student.id} name={student.name} />
-      ))}
+    <h2>Product App</h2>
+    {products.map((product) => (
+      <ProductCard key={product.No} name={product.name} price={product.price}/>
+    
+    
+
+    ))}
     </>
-  );
+  )
 }
 
-export default App;
+export default App
