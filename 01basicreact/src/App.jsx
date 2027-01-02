@@ -916,30 +916,112 @@
 
 // export default App;
 
-
 // Bonus Challenge 31/12
 
-import ProductCard from "./Components/ProductCard";
+// import ProductCard from "./Components/ProductCard";
+
+// function App() {
+
+//   const products = [
+//     {No: 1, name: "Book", price: 200},
+//     {No: 2, name: "Pen", price: 20},
+//     {No: 3, name: "Pencil", price: 10},
+//     {No: 4, name: "Shopner", price: 5}
+//   ]
+//   return(
+//     <>
+//     <h2>Product App</h2>
+//     {products.map((product) => (
+//       <ProductCard key={product.No} name={product.name} price={product.price}/>
+
+//     ))}
+//     </>
+//   )
+// }
+
+// export default App
+
+// 2/1/27 Day 9 Form And Input Handling
+
+// import { useState } from "react";
+
+// function App() {
+//   const [name,setName] = useState("");
+
+//   return (
+//     <>
+//     <input type="text" value={name} onChange={(e) => setName(e.target.value)}/>
+
+//     <h2>{name}</h2>
+//     </>
+//   )
+// }
+
+// export default App
+
+// function handleSubmit(e) {
+//   e.preventDefault();
+
+//   console.log("Form Submitted");
+// }
+
+// 1.
+
+import { useState } from "react";
 
 function App() {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [submitted, setSubmitted] = useState(null);
 
-  const products = [
-    {No: 1, name: "Book", price: 200},
-    {No: 2, name: "Pen", price: 20},
-    {No: 3, name: "Pencil", price: 10},
-    {No: 4, name: "Shopner", price: 5}
-  ]
-  return(
+  function handleSubmit(e) {
+    e.preventDefault();
+
+    setSubmitted({ name: name, email: email });
+  }
+
+  function handleReset() {
+    setName("");
+    setEmail("");
+    setPassword("");
+    setSubmitted(null);
+  }
+
+  return (
     <>
-    <h2>Product App</h2>
-    {products.map((product) => (
-      <ProductCard key={product.No} name={product.name} price={product.price}/>
-    
-    
+      <form onSubmit={handleSubmit}>
+        <input
+          type="text"
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+        />
 
-    ))}
+        <input
+          type="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+        />
+
+        <input
+          type="password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+        />
+
+        <button type="submit">Submit Btn</button>
+      </form>
+
+      {submitted && (
+        <div>
+          <h2>{submitted.name}</h2>
+          <h2>{submitted.email}</h2>
+        </div>
+      )}
+
+      <button onClick={handleReset}>Reset Btn</button>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
